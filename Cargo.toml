@@ -1,0 +1,3 @@
+[workspace]
+members = ["ash-cli","ash-core"]
+resolver = "2"
